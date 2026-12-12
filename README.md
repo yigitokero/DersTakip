@@ -41,7 +41,7 @@ APK çıktısı: `app/build/outputs/apk/debug/app-debug.apk`
 
 APK'yı GitHub Releases sayfasından indirin:
 
-["En son sürümü indir"](https://github.com/yigitokero/DersTakip)
+[En son sürümü indir](https://github.com/yigitokero/DersTakip/releases)
 
 1. Releases sayfasında en son sürümün altındaki **DersTakip.apk** dosyasını indirin.
 2. Dosyayı Android cihazınızda açın.
